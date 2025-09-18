@@ -1,2 +1,3 @@
 # Smart-india-hackathon-team-
-This is my repository 
+This is my first github repository 
+Author:-Trisha Mehta 
